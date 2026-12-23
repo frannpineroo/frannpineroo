@@ -45,9 +45,17 @@ I build backend systems with Node.js, design REST APIs, and work with database-d
 
 ## 🚀 Featured Projects
 
-### 🔹 [monedapp](https://github.com/frannpineroo/monedapp)
-Multi-currency ledger for Argentine freelancers and *monotributistas*. Track income and expenses across currencies with proper double-entry accounting.
-`TypeScript`
+### 🔹 [PayDrop](https://github.com/frannpineroo/paydrop)
+Milestone-based escrow for freelancers on Cardano, with fees, disputes, and timeouts so funds never get stuck. Deployed on testnet for the Cardano DevX Hackathon 2026.
+`TypeScript` · `Next.js` · `Aiken` · `MeshJS`
+
+### 🔹 [Kora.ai](https://github.com/frannpineroo/kora.ai) · [Live demo](https://kora-three-murex.vercel.app)
+AI study web app that summarizes PDFs and answers questions about them, citing the source page. Built with Claude Code.
+`TypeScript` · `Next.js` · `Supabase` · `pgvector` · `Gemini`
+
+### 🔹 [Teamup](https://github.com/frannpineroo/teamup)
+Local-first desktop workspace where developers and coding agents share project context in real time.
+`Go` · `PostgreSQL` · `React` · `Wails`
 
 ### 🔹 [FinTrack](https://github.com/frannpineroo/fintrack)
 Web app for splitting shared expenses among groups of friends, family, or partners. Records expenses, divides them automatically or manually, and tracks who owes what.
